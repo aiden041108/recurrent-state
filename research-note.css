@@ -1,9 +1,45 @@
-.research-card{max-width:890px;margin:32px auto;background:white;border:1px solid #cad7e8;border-radius:14px;overflow:hidden;text-align:left}
-.research-card summary{cursor:pointer;padding:26px 28px;color:var(--ink);font-weight:650;font-size:21px;line-height:1.5}
-.research-card summary .small-label{display:block;margin-bottom:9px}
-.research-card summary:focus-visible{outline:3px solid #3866ac;outline-offset:-4px}
-.research-card .card-body{padding:0 28px 28px}.research-card .card-hint{font-size:13px;font-weight:400;color:var(--muted);display:block;margin-top:9px}
+/* Scoped to the research follow-up; the existing experiments keep their styles. */
+.research-card{max-width:890px;margin:32px auto;background:#fff;border:1px solid #cad7e8;border-radius:14px;overflow:hidden;text-align:left}
+.research-card>summary{cursor:pointer;padding:26px 28px;color:var(--ink);font-weight:650;font-size:21px;line-height:1.5;list-style:none;position:relative}
+.research-card>summary::-webkit-details-marker{display:none}
+.research-card>summary::after{content:"+";position:absolute;right:26px;top:23px;font-size:25px;font-weight:400;color:var(--blue)}
+.research-card[open]>summary::after{content:"−"}
+.research-card>summary .small-label{display:block;margin:0 32px 12px 0;font-size:14px}
+.research-card .card-question{display:block;padding-right:26px}
+.research-card>summary:focus-visible{outline:3px solid var(--blue);outline-offset:-4px}
+.research-card .card-body{padding:0 28px 28px}
+.research-card .card-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:18px;font-size:14px;font-weight:400;color:var(--muted)}
+.research-card .card-hint{font-size:14px;font-weight:400;color:var(--muted);display:block;margin-top:13px}
+.review-badge{display:inline-block;border:1px solid #ead5a0;border-radius:30px;background:#fff8e8;padding:3px 11px;color:#634d1c;font-size:14px;font-weight:650;white-space:nowrap}
 .review-status{padding:16px 20px;background:#fff8e8;border:1px solid #ead5a0;border-radius:8px;margin:20px 0;font-size:14px;color:#634d1c}
-.review-status label{display:flex;gap:10px;align-items:center;font-weight:650}.review-status input{width:18px;height:18px;flex:none;opacity:1}.review-status p{margin:8px 0 0}
-.research-note{max-width:900px;margin:auto;padding:45px 24px 80px}.research-note h1{font-size:clamp(32px,5vw,49px);margin-top:28px}.research-note h2{font-size:28px;margin:55px 0 20px}.research-note h3{font-size:21px;margin:30px 0 16px}.research-note figure{margin:28px 0}.research-note details{border-left:3px solid #b3c7e2;padding:14px 20px;margin:22px 0;background:var(--wash)}.research-note summary{cursor:pointer;color:var(--ink);font-weight:650}.research-note details p:first-of-type{margin-top:16px}.research-note .equation{font:20px/1.9 Georgia,serif;color:var(--ink);background:var(--wash);padding:18px;overflow-x:auto;margin:20px 0;text-align:center}.research-note nav{display:flex;gap:10px 24px;flex-wrap:wrap;margin:30px 0;font-size:14px}.research-note .small-print{font-size:14px}.research-note li{margin-bottom:10px}.research-note .table-wrap{max-width:100%}
-@media(max-width:600px){.research-card summary{padding:20px;font-size:18px}.research-card .card-body{padding:0 20px 22px}.research-note .equation{font-size:17px}.research-note{padding-inline:20px}}
+.review-status label{display:flex;gap:10px;align-items:center;font-weight:650}
+.review-status input{width:18px;height:18px;flex:none;opacity:1;cursor:default}
+.review-status p{margin:8px 0 0}
+.research-note{max-width:900px;margin:auto;padding:45px 24px 80px}
+.research-note h1{font-size:clamp(32px,5vw,49px);margin-top:28px}
+.research-note h2{font-size:28px;margin:55px 0 20px;scroll-margin-top:28px}
+.research-note h3{font-size:21px;margin:30px 0 16px;scroll-margin-top:28px}
+.research-note figure{margin:28px 0}
+.research-note details{border-left:3px solid #b3c7e2;padding:14px 20px;margin:22px 0;background:var(--wash)}
+.research-note summary{cursor:pointer;color:var(--ink);font-weight:650}
+.research-note summary:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
+.research-note details p:first-of-type{margin-top:16px}
+.research-note .equation{font:20px/1.9 Georgia,serif;color:var(--ink);background:var(--wash);padding:18px;overflow-x:auto;margin:20px 0;text-align:center}
+.research-note math{font-family:math;font-size:1.1em}
+.research-note .equation math{min-width:max-content;margin:8px auto}
+.research-note nav{display:flex;gap:10px 24px;flex-wrap:wrap;margin:30px 0;font-size:14px}
+.research-note .small-print{font-size:14px}
+.research-note li{margin-bottom:10px}
+.research-note .table-wrap{max-width:100%;overflow-x:auto}
+.research-note .section-kicker{font-size:14px}
+.research-note caption{text-align:left;line-height:1.6;padding-bottom:12px}
+@media(max-width:600px){
+ .research-card>summary{padding:20px;font-size:18px}
+ .research-card>summary::after{right:18px;top:17px}
+ .research-card .card-body{padding:0 20px 22px}
+ .research-card .card-meta{align-items:flex-start;flex-direction:column}
+ .research-note .equation{font-size:17px;padding:14px}
+ .research-note{padding-inline:20px}
+ .research-note details{padding:14px}
+ .research-note table{font-size:14px}
+}
