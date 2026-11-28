@@ -55,8 +55,8 @@ Local asset links, English page text, data shape and CSV values checked. Browser
 
 ## AI-agent follow-up: state distributions
 
-`state-distribution.html` summarizes the November 28, 2026 local study, with assumptions, controls, mathematical proofs, and reproducible tables. The main page links it from an expandable Research Question card under The next experiments. Human scientific review is pending; the unchecked, disabled checkbox records that status. The lightweight archive excludes the original NPZ, which remains a release asset.
+`state-distribution.html` summarizes the November 28, 2026 exploratory study, its findings, mathematical reasoning, and limitations. The main page links it from an expandable Research Question card under The next experiments. Human scientific review is pending; the unchecked, disabled checkbox records that status. The original state capture remains an existing release asset.
 
 The follow-up distinguishes exact identities, observations in recorded states, and conditional probabilistic models. It follows Question → Hypotheses and assumptions → Experiments → Findings → Mathematical proofs → Limitations and next experiments. Display equations use native MathML (no external math renderer); proofs expand on demand. The research date and Human review pending badge remain visible when the card is collapsed.
 
-The retrospective layer 0 / head 0 CDF diagnostic is 0.0058, paired with its 13.07× factorized fourth-moment ratio. The downloadable English report matches the hosted version and includes its styles and figures for offline reading; source trajectories remain in the existing release.
+The retrospective layer 0 / head 0 CDF diagnostic is 0.0058, paired with its 13.07× factorized fourth-moment ratio.
