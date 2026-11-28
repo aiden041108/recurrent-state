@@ -8,6 +8,7 @@
 <meta content="Inside the Recurrent State: Pre-Experiment URP" property="og:title"/>
 <meta content="Outliers, low-rank structure, and quantization in Qwen3.5-0.8B. An interactive experiment report." property="og:description"/>
 <meta content="#ffffff" name="theme-color"/>
+<link href="research-note.css?v=20261128" rel="stylesheet"/>
 <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="style.css?v=20261124-expanded" rel="stylesheet"/>
 <script defer="" src="vendor/plotly.min.js"></script><script defer="" src="app.js?v=20261124-live-camera"></script>
@@ -104,6 +105,15 @@
 <div class="reading-width"><p class="section-kicker">What the result establishes</p><h2>Low-rank structure has practical value for reconstruction.</h2><p>The experiment goes beyond locating outliers: retaining singular directions improves static quantization even when the correction’s bytes count against the budget. High spectral energy alone does not establish that benefit; the reconstruction comparison does.</p></div>
 <div class="identity-panel"><span class="small-label">Scope</span><p><strong>This is a reconstruction result for recorded states.</strong></p><p>It does not yet establish better model outputs, stable long-context recurrence, decoding speed, or measured memory savings.</p></div>
 <div class="reading-width subsection"><h3>What is still missing?</h3><p>One document and six layer/head pairs provide limited coverage. Every state gets a fresh exact SVD, and each quantized state is evaluated independently. No quantization error feeds into the next update.</p><h3>The next experiments</h3><p>First, feed reconstructed states back into the recurrent cache and measure output error and perplexity. Then test longer, independent documents and more heads. Finally, reuse or update the low-rank basis less often, and compare actual runtime and packed memory against stronger channel-preservation methods.</p></div>
+<details class="research-card" id="research-question">
+<summary><span class="small-label">Research question · AI-agent follow-up</span>Why does SVD help, and what does it imply about the state distribution?<span class="card-hint">November 28, 2026 · Human review pending<br/>Open the research summary, findings, and mathematical report</span></summary>
+<div class="card-body">
+<div class="review-status"><label><input type="checkbox" disabled aria-describedby="research-review-status"/>Human reviewed — not yet</label><p id="research-review-status">Research performed by an OpenAI Codex AI agent on <strong>November 28, 2026 (Asia/Seoul)</strong>. Human scientific review has not been completed. Automated checks and AI-agent reviews do not count as human review.</p></div>
+<p><strong>Hypothesis:</strong> the unusual pooled distribution may arise from mixing coordinates with different scales. We tested the assumptions behind this explanation before considering named probability laws.</p>
+<p><strong>Finding:</strong> scale normalization substantially reduces kurtosis, but coherent low-rank structure remains. Magnitude-preserving sign controls disrupt that structure. Localized singular-vector coordinates provide an exact connection to rank-one fourth moments, and SVD energy yields a proven Wasserstein bound on entry-distribution approximation.</p>
+<p><strong>Scope:</strong> an exploratory analysis of the same one-document state capture, not independent replication or proof of a universal distribution.</p>
+<a class="pill primary" href="state-distribution.html">Read the English report &amp; mathematical derivations →</a>
+</div></details>
 <div class="takeaway closing"><span class="small-label">The next question</span><p><strong>Can this reconstruction advantage survive recurrent feedback and a realistic compute budget?</strong></p></div>
 </div></section>
 

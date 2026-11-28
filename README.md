@@ -52,3 +52,7 @@ Visual direction inspired by https://leapquant.github.io/; the page and figures 
 ## Verification
 
 Local asset links, English page text, data shape and CSV values checked. Browser checks covered immediate slider updates, signed/magnitude, layer/head changes, fixed scale, forward-only stop at 256, and mobile overflow. JavaScript data/control tests also used the actual FP32 files. See the supplied validation report for model-run consistency checks and numerical tolerances.
+
+## AI-agent follow-up: state distributions
+
+`state-distribution.html` summarizes the November 28, 2026 local study, with assumptions, controls, mathematical proofs, and reproducible tables. The main page links it from an expandable Research Question card under The next experiments. Human scientific review is pending; the unchecked, disabled checkbox records that status. The lightweight archive excludes the original NPZ, which remains a release asset.
