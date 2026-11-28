@@ -125,14 +125,14 @@
 <a class="pill primary" href="state-distribution.html">Read the English report &amp; mathematical derivations →</a>
 </div></details>
 <details class="research-card column-research-card" id="column-persistence-question">
-<summary><span class="small-label">Research Question · AI-agent follow-up</span><span class="card-question">Do recurring large columns persist across text genres, and what could that imply about a head’s role?</span><span class="card-meta"><span>Research date: <time datetime="2026-11-28">November 28, 2026</time> (Asia/Seoul)</span><span class="review-badge">Human review pending</span></span><span class="card-hint">Expand for the design, findings, limitations, and full report.</span></summary>
+<summary><span class="small-label">Research Question · AI-agent follow-up</span><span class="card-question">Do recurring large columns persist across text genres, and what could that imply about a head’s role?</span><span class="card-meta"><span>Research date: <time datetime="2026-11-28">November 28, 2026</time> (Asia/Seoul)</span><span class="review-badge">Human review pending</span></span><span class="card-hint">Expand for the experiment, observations, and limitations.</span></summary>
 <div class="card-body">
 <div class="review-status"><label><input type="checkbox" disabled aria-describedby="column-review-status"/>Human reviewed — not yet</label><p id="column-review-status">The site author observed recurring large columns in Experiment 2 and proposed this research question. Experimental design, execution, and analysis were performed by an OpenAI Codex AI agent on <strong>November 28, 2026 (Asia/Seoul)</strong>. Human scientific review and independent human replication have not been completed. Automated checks and AI-agent reviews do not count as human review.</p></div>
 <p><strong>Design:</strong> a separate 12-document experiment: three Python code excerpts, three Wikipedia pages, three NASA articles, and three novels. After a 128-token prefix, compare 64 greedily generated tokens with the source’s next 64 tokens. The six primary columns were selected before this run.</p>
 <p><strong>Finding:</strong> three fixed columns were largest at every position in tokens 65–128 and both 129–192 continuation branches, across all 12 documents. All six remained among the four largest columns at 98.2–100% of generated positions on average. L16H1 showed a code–literature difference worth testing further.</p>
 <p><strong>Interpretation:</strong> the same large coordinates can recur across documents. Magnitude does not establish information content or functional importance. Genre, topic, source, and token composition vary together; repeated generated text also limits the conclusion.</p>
 <p><strong>Next:</strong> trace the value path behind early-large columns, compare matched content in different formats, and test selective column interventions against control columns.</p>
-<a class="pill primary" href="column-persistence.html">Read the English report and evidence</a>
+<a class="pill primary" href="column-persistence.html">Read the experiment summary and results</a>
 </div></details>
 <div class="takeaway closing"><span class="small-label">The next question</span><p><strong>Can this reconstruction advantage survive recurrent feedback and a realistic compute budget?</strong></p></div>
 </div></section>

@@ -9,10 +9,10 @@
 <h1>Do the same large columns persist across different texts?</h1>
 <p>The site author noticed recurring large columns in Experiment 2’s 3D trajectory and asked whether they persist across code, encyclopedic text, articles, and literature—and whether that could reveal a head’s role.</p>
 <p><strong>Research date:</strong> <time datetime="2026-11-28">November 28, 2026</time> (Asia/Seoul)</p>
-<div class="review-status"><strong>Agent-executed study · Human review pending</strong><label><input type="checkbox" disabled aria-describedby="column-review-explanation">Human reviewed — not yet</label><p id="column-review-explanation">The observation and research question came from the site author. Experimental design, execution, analysis, and this report were produced by an OpenAI Codex AI agent. Human scientific review and independent human replication have not been completed.</p><p>Automated numerical checks and AI-agent reviews do not count as human scientific validation. This disabled checkbox records editorial status; visitors cannot change it.</p></div>
+<div class="review-status"><strong>Agent-executed study · Human review pending</strong><label><input type="checkbox" disabled aria-describedby="column-review-explanation">Human reviewed — not yet</label><p id="column-review-explanation">The observation and research question came from the site author. This exploratory experiment and its summary were produced by an OpenAI Codex AI agent. The site author has not yet reviewed these results.</p></div>
 <div class="takeaway"><span class="small-label">TL;DR</span><p>Three of six fixed columns stayed largest in every document throughout the late prompt and both continuation phases. All six stayed in the top four at <strong>98.2–100% of generated positions on average</strong>. Some rankings depended on the text; <strong>persistence does not establish a specialized function</strong>.</p></div>
 </header>
-<nav aria-label="Research note sections"><a href="#design">Design</a><a href="#findings">Findings</a><a href="#mechanism">What could make a column large?</a><a href="#limits">Limits &amp; next tests</a><a href="#evidence">Evidence &amp; code</a></nav>
+<nav aria-label="Research note sections"><a href="#design">Design</a><a href="#findings">Findings</a><a href="#mechanism">What could make a column large?</a><a href="#limits">Limits &amp; next tests</a></nav>
 <section id="design"><h2>A controlled first test of the observation</h2>
 <p>The primary question is deliberately narrower than function: <strong>when the input document changes, does the same previously identified column remain large?</strong> Six layer/head/column choices were frozen from the earlier capture before examining this new run. The new documents were not used to choose those columns.</p>
 <p>For each of 12 public source excerpts, the model reads 128 tokens from a fresh state. One branch then greedily generates 64 tokens; a second fresh branch reads the identical prefix followed by the source’s original next 64 tokens. This matches context length while changing the continuation. There is no chat template or added special token. State is measured after consuming each token.</p>
@@ -53,12 +53,5 @@
 <ol><li><strong>Trace the value path.</strong> For L16 H0 / column 73, inspect value projection weights and input activations, and how their scales create the large first-token coordinate.</li>
 <li><strong>Separate content, format, and function.</strong> Present matched content as code and prose, with controlled tasks and lengths. Then weaken the candidate column and compare task performance against suitable control columns. A selective performance effect is stronger functional evidence than a ranking difference.</li></ol>
 </section>
-<section id="evidence"><h2>Numerical checks and evidence</h2>
-<p>All 12 documents, 24 branches, and 12 pairs completed; every generation produced 64 tokens without early EOS. The two branches’ prefix traces agree exactly. A separate CPU audit recomputed checkpoint metrics from raw states and all summary rows from the full-token column measurements. Replaying stored effective inputs recovered the saved state checkpoints with a maximum relative discrepancy of <strong>6.95 × 10<sup>−7</sup></strong>. These checks support implementation consistency, not human review or causal identification.</p>
-<p>The compact evidence bundle contains the primary CSV summaries, fixed column choices, corpus and source/license records, run metadata, numerical audit, collection/analysis code, and the rerunnable notebook. It omits the large raw per-token arrays; the complete raw export remains a separate research artifact. The notebook can regenerate them and requires model inference.</p>
-<ul><li><a href="downloads/column-persistence-study.zip" download>Download compact evidence and reproduction bundle</a></li>
-<li><a href="downloads/recurrent_state_genre_experiment.ipynb" download>Colab notebook</a> · <a href="downloads/recurrent_genre_report_ko.pdf">Two-page Korean report</a></li>
-<li>The evidence bundle includes document-level CSV measurements, the independent numerical audit, source provenance, and reproduction notes.</li>
-</ul>
 <p><a href="index.html#column-persistence-question">Return to the research questions</a></p>
-</section></main></body></html>
+</main></body></html>
