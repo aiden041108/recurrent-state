@@ -1,0 +1,8 @@
+/* Agent follow-up: observed columns, with an explicit review status. */
+.column-followup{max-width:890px;margin:32px auto 28px;padding:25px 28px;background:#f4f7fc;border:1px solid #d7e2f0;border-left:3px solid #668ac0;border-radius:8px}
+.column-followup h3{font-size:23px;margin:10px 0 16px}.column-followup p{font-size:16px;line-height:1.75}.column-followup .small-label{font-size:12px;margin-bottom:8px}.column-followup .followup-status{font-size:14px;color:#5b687a;margin-bottom:18px}
+.column-research-card:target{border-color:#668ac0;box-shadow:0 0 0 3px #e7eef8}.column-research-card .card-hint{font-size:14px}.column-research-card .pill,.column-followup .pill{font-size:14px}
+@media(max-width:600px){.column-followup{margin:25px 10px;padding:20px}.column-followup h3{font-size:21px}.column-followup .pill{white-space:normal;text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.column-research-card .card-question{display:block}.column-research-card .card-meta{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;margin-top:14px;font-size:14px;font-weight:400}.column-research-card .review-badge{display:inline-block;padding:3px 10px;border-radius:20px;color:#71531a;background:#fff7df;border:1px solid #ecd7a3;font-size:14px}.column-research-note .equation{overflow-x:auto}
